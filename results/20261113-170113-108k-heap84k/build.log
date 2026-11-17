@@ -1,0 +1,3 @@
+   Compiling cortex-m4-verifier v0.1.0 (/mnt/d/2026/2026秋/轻量级匿名凭证/firmware)
+    Finished `release` profile [optimized + debuginfo] target(s) in 3.73s
+target/firmware-108k-heap84k.elf

@@ -1,0 +1,12 @@
+ZKMCU_PHASE1_BEGIN
+CONFIG machine=mps2-an386 cpu=cortex-m4 target=thumbv7em-none-eabi
+CONFIG ram_kib=112 heap_capacity_bytes=90112
+INPUT relation=x*x=y x=3 public_y=9 wrong_public_y=10
+INPUT_BYTES vk=580 proof=256 public=36
+CASE valid result=Ok(true) expected=Ok(true)
+CASE wrong_public result=Ok(false) expected=Ok(false)
+CASE invalid_encoding result=Err(InvalidFq) expected=Err(InvalidFq)
+MEMORY heap_capacity_bytes=90112 heap_peak_requested_bytes=80544 heap_live_requested_bytes=0
+MEMORY stack_high_water_bytes=16244 stack_method=canary stack_guard_bytes=512
+SUMMARY passed=true
+ZKMCU_PHASE1_END

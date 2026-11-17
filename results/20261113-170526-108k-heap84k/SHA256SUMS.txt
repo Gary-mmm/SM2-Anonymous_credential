@@ -1,0 +1,9 @@
+bfe38caa445963f72cf3538e7825d217e01dd73f3cedb3584c593b15a87fbf47  /mnt/d/2026/2026秋/轻量级匿名凭证/results/20261113-170526-108k-heap84k/build.log
+3d4b7ee7bd2ed0f302316eaff3cbc5fd3e309b05ac2758f599d8d840237cf781  /mnt/d/2026/2026秋/轻量级匿名凭证/results/20261113-170526-108k-heap84k/environment.txt
+6754be76838a3ff9e417b8ea62c250e4e8d21a933192d59409dc98d9aa9838e2  /mnt/d/2026/2026秋/轻量级匿名凭证/results/20261113-170526-108k-heap84k/firmware.elf
+200caeccb14aceb0b09f0dfe5f9f8e7e25d3742da09a22ea9a3c1e24f20d6052  /mnt/d/2026/2026秋/轻量级匿名凭证/results/20261113-170526-108k-heap84k/memory-report.txt
+554260e76e3fbef6965f4c62d6cae2ebfdbf49617e95419b95717ef2dae87dfa  /mnt/d/2026/2026秋/轻量级匿名凭证/results/20261113-170526-108k-heap84k/qemu-run-1.log
+554260e76e3fbef6965f4c62d6cae2ebfdbf49617e95419b95717ef2dae87dfa  /mnt/d/2026/2026秋/轻量级匿名凭证/results/20261113-170526-108k-heap84k/qemu-run-2.log
+554260e76e3fbef6965f4c62d6cae2ebfdbf49617e95419b95717ef2dae87dfa  /mnt/d/2026/2026秋/轻量级匿名凭证/results/20261113-170526-108k-heap84k/qemu-run-3.log
+95339175f53470712db0cfd3a86a366bcd8cd36e34ef9c0745228dae90c83513  /mnt/d/2026/2026秋/轻量级匿名凭证/results/20261113-170526-108k-heap84k/vector-generation.log
+71f4d632615d46705da69e75c0a84fed9a2ab0f8ebe2317a24174946a2a11050  /mnt/d/2026/2026秋/轻量级匿名凭证/results/20261113-170526-108k-heap84k/vector-manifest.txt

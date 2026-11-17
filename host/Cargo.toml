@@ -1,0 +1,17 @@
+[package]
+name = "square-vector-generator"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+ark-bn254 = "=0.5.0"
+ark-ec = "=0.5.0"
+ark-ff = "=0.5.0"
+ark-groth16 = { version = "=0.5.0", default-features = false, features = ["parallel"] }
+ark-relations = "=0.5.1"
+ark-snark = "=0.5.1"
+rand_chacha = "=0.3.1"
+sha2 = "=0.10.9"
+zkmcu-verifier = "=0.1.0"
+

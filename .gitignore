@@ -1,0 +1,6 @@
+/target/
+/results/*/firmware.elf
+/results/*/firmware.map
+*.swp
+*.tmp
+

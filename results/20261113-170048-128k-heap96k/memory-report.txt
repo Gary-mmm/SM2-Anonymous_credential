@@ -1,0 +1,37 @@
+elf=target/firmware-128k-heap96k.elf
+elf_sha256=748d58f5fe482aedb0a0d2955bde80760de24b6ea1fba101db1f854cdd993533
+--- size -A (raw section evidence) ---
+target/firmware-128k-heap96k.elf  :
+section             size        addr
+.vector_table       1024           0
+.text              33152        1024
+.rodata             6364       34176
+.data                  0   536870912
+.gnu.sgstubs           0       40544
+.bss                4268   536870912
+.uninit                0   536875180
+.heap              98304   536875184
+.debug_abbrev       3167           0
+.debug_info        44419           0
+.debug_aranges      2184           0
+.debug_ranges      10224           0
+.debug_str        106704           0
+.comment             139           0
+.ARM.attributes       48           0
+.debug_frame        6544           0
+.debug_line        36536           0
+.debug_loc           109           0
+.debug_pubnames      666           0
+.debug_pubtypes       71           0
+Total             353923
+
+
+--- derived non-overlapping RAM categories ---
+static_ram_excluding_heap_bytes=4268
+heap_capacity_section_bytes=98304
+stack_high_water_bytes=see QEMU run log
+heap_peak_arena_used_bytes=see QEMU run log
+heap_peak_requested_bytes=see QEMU run log
+note=heap_peak_arena_used_bytes is TLSF capacity minus free payload and includes allocator overhead/alignment/fragmentation
+note=heap_peak_requested_bytes counts live requested payload only and is retained as a lower-bound cross-check
+note=do not add the heap arena twice; .heap is excluded from static_ram_excluding_heap_bytes

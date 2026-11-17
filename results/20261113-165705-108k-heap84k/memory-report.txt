@@ -1,0 +1,35 @@
+elf=target/firmware-108k-heap84k.elf
+elf_sha256=e4c354352639114b32f46ebad656f64b2cbc4d2f0801476e765eee905de0831e
+--- size -A (raw section evidence) ---
+target/firmware-108k-heap84k.elf  :
+section             size        addr
+.vector_table       1024           0
+.text              32984        1024
+.rodata             6300       34008
+.data                  0   536870912
+.gnu.sgstubs           0       40320
+.bss                4264   536870912
+.uninit                0   536875176
+.heap              86016   536875176
+.debug_abbrev       3167           0
+.debug_info        43416           0
+.debug_aranges      2176           0
+.debug_ranges      10104           0
+.debug_str         98440           0
+.comment             139           0
+.ARM.attributes       48           0
+.debug_frame        6516           0
+.debug_line        35824           0
+.debug_loc           109           0
+.debug_pubnames      666           0
+.debug_pubtypes       71           0
+Total             331264
+
+
+--- derived non-overlapping RAM categories ---
+static_ram_excluding_heap_bytes=4264
+heap_capacity_section_bytes=86016
+stack_high_water_bytes=see QEMU run log
+heap_peak_requested_bytes=see QEMU run log
+note=heap peak counts live requested payload bytes; allocator metadata/alignment overhead is not included
+note=do not add the heap arena twice; .heap is excluded from static_ram_excluding_heap_bytes

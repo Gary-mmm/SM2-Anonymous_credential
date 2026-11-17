@@ -1,0 +1,20 @@
+[package]
+name = "cortex-m4-verifier"
+version = "0.1.0"
+edition = "2021"
+publish = false
+build = "build.rs"
+
+[dependencies]
+cortex-m = { version = "=0.7.7", features = ["critical-section-single-core"] }
+cortex-m-rt = "=0.7.5"
+cortex-m-semihosting = "=0.5.0"
+embedded-alloc = { version = "=0.7.0", features = ["tlsf"] }
+zkmcu-verifier = "=0.1.0"
+
+[[bin]]
+name = "cortex-m4-verifier"
+path = "src/main.rs"
+test = false
+bench = false
+

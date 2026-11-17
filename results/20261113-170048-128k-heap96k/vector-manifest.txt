@@ -1,0 +1,16 @@
+# Phase-1 deterministic vector manifest
+relation=x*x=y
+x=3
+y=9
+wrong_y=10
+generator_seed=0xa11ce5e7
+arkworks_valid=true
+arkworks_wrong_public=false
+zkmcu_valid=true
+zkmcu_wrong_public=false
+zkmcu_invalid=Err(InvalidFq)
+file=vk.bin bytes=580 sha256=6129004bffb6da203bca3dd3775ff15f268f0a2b5bcaa01e59b591b75344d42f
+file=proof.bin bytes=256 sha256=3abb14d22376f2669cf0b63f1f4bb8609c6bfa3744e50266c4272e8b5ae8bc84
+file=public-9.bin bytes=36 sha256=9a43f1efbd6ceadfd43f6328dac7b0c524a4da610a154c2ae3af8bf4f4d93cff
+file=public-10.bin bytes=36 sha256=5921bea02e42ee45b13f740fd839509753ab9ff6f69567f2cf44242fd4bcad3e
+file=proof-invalid.bin bytes=256 sha256=ca6ef2206815087d61321fcfe58894202adf3bf5bec09a997338a86a933f2a78

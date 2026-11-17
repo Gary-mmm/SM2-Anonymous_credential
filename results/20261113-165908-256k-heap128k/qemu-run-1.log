@@ -1,0 +1,6 @@
+ZKMCU_PHASE1_BEGIN
+CONFIG machine=mps2-an386 cpu=cortex-m4 target=thumbv7em-none-eabi
+CONFIG ram_kib=256 heap_capacity_bytes=131072
+INPUT relation=x*x=y x=3 public_y=9 wrong_public_y=10
+INPUT_BYTES vk=580 proof=256 public=36
+PANIC PanicInfo { message: RefCell already borrowed, location: Location { file: "/home/mmm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-alloc-0.7.0/src/tlsf.rs", line: 114, column: 35 }, can_unwind: true, force_no_backtrace: false }
